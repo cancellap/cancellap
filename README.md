@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&lines=Olá,+meu+nome+é+Pedro+Cancella;Backend+Developer;Java+%7C+.NET+%7C+Python" alt="Olá, meu nome é Pedro Cancella — Backend Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&center=true&vCenter=true&width=500&lines=Olá,+meu+nome+é+Pedro+Cancella;Backend+Developer;Java+%7C+.NET+%7C+Python" alt="Pedro Cancella" />
 </h1>
 
 <p align="center">
